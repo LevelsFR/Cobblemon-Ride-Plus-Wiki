@@ -248,41 +248,8 @@ FORM = {
       "ridePlusRotation": {"x": 0.0, "y": 0.0, "z": 0.0}}]},
 }
 
-MULTI = {
-    "target": "cobblemon:rayquaza",
-    "riding": {
-        "behaviours": {
-            "LAND": {"key": "cobblemon:land/horse", "rideSounds": [],
-                     "stats": {"SPEED": "40-60", "ACCELERATION": "40-60", "JUMP": "20-40",
-                               "SKILL": "40-60", "STAMINA": "40-60"}},
-            "LIQUID": {"key": "cobblemon:liquid/boat", "rideSounds": [],
-                       "stats": {"SPEED": "30-50", "ACCELERATION": "30-50", "JUMP": "20-40",
-                                 "SKILL": "30-50", "STAMINA": "40-60"}},
-            "AIR": {"key": "cobblemon:air/jet", "rideSounds": [],
-                    "stats": {"SPEED": "60-80", "ACCELERATION": "50-70", "JUMP": "30-50",
-                              "SKILL": "40-60", "STAMINA": "40-60"}}
-        },
-        "seats": [{
-            "locator": "seat_1",
-            "ridePlusOffset": {"x": 0, "y": 0, "z": 0},
-            "ridePlusRotation": {"x": 0, "y": 0, "z": 0},
-            "ridePlusModeOverrides": {
-                "LAND": {"poseOverrides": {
-                    "STAND": {"offset": {"x": 0, "y": 0, "z": 0}},
-                    "WALK": {"offset": {"x": 0, "y": 0.1, "z": 0}}
-                }},
-                "LIQUID": {"poseOverrides": {
-                    "FLOAT": {"offset": {"x": 0, "y": 0.2, "z": 0}},
-                    "SWIM": {"offset": {"x": 0, "y": 0.2, "z": -0.2}}
-                }},
-                "AIR": {"poseOverrides": {
-                    "FLY": {"offset": {"x": 0, "y": 0.1, "z": 0},
-                            "rotation": {"x": 5, "y": 0, "z": 0}}
-                }}
-            }
-        }]
-    }
-}
+MULTI = json.loads((ROOT / "wiki/examples/greninja.json").read_text(encoding="utf-8"))
+
 
 def multimode_section(lang):
     if lang == "fr":
@@ -296,7 +263,7 @@ def multimode_section(lang):
                    "poseOverrides, par pose dans ce mode. ridePlusPoseOverrides s’applique à une pose "
                    "quel que soit le mode. Une valeur définie dans le mode et la pose est prioritaire, "
                    "puis viennent la pose seule, le mode et les valeurs de base. Les champs absents sont hérités.")
-        warning = ("Exemple de structure pour Rayquaza avec valeurs illustratives. Vérifiez le locator et "
+        warning = ("Exemple de Greninja avec les modes LAND et LIQUID et les poses STAND, WALK, FLOAT et SWIM. Vérifiez le locator et "
                    "calibrez chaque pose en jeu. Pour remplacer une monture existante, partez de sa définition "
                    "complète et conservez ses sièges, conditions et comportements utiles. Les données natives "
                    "ou d’autres mods peuvent être prioritaires. Une forme régionale ou Méga se cible séparément "
@@ -313,7 +280,7 @@ def multimode_section(lang):
                    "poseOverrides, per pose within that mode. ridePlusPoseOverrides applies to a pose "
                    "across modes. Mode and pose values take priority over pose-only, mode-only and base "
                    "values, in that order. Omitted fields inherit their previous values.")
-        warning = ("This Rayquaza example illustrates the structure. Verify the locator and calibrate each "
+        warning = ("This Greninja example uses LAND and LIQUID with STAND, WALK, FLOAT and SWIM poses. Verify the locator and calibrate each "
                    "pose in game. When replacing an existing mount, start with its complete definition "
                    "and preserve useful seats, conditions and behaviours. Native or other mod data may "
                    "take precedence. Target regional or Mega forms separately with form_ridings and "
@@ -321,12 +288,12 @@ def multimode_section(lang):
         test = ("Test land, water surface, swimming and flight separately when those poses exist. "
                 "Check transitions and every seat. /rideplusdebug reports the active mode and pose.")
     examples = ('<p>Fiches du catalogue, <a href="mounts/golisopod.html">Golisopod</a> et '
-                '<a href="mounts/rayquaza.html">Rayquaza</a>.</p>' if lang == "fr" else
+                '<a href="mounts/greninja.html">Greninja</a>.</p>' if lang == "fr" else
                 '<p>Catalogue examples, <a href="mounts/golisopod.html">Golisopod</a> and '
-                '<a href="mounts/rayquaza.html">Rayquaza</a>.</p>')
+                '<a href="mounts/greninja.html">Greninja</a>.</p>')
     return ('<section class="guide-section"><h2>' + esc(title) + '</h2><p>' + esc(intro)
             + '</p><p>' + esc(details) + '</p><p><code>'
-            + esc("data/cobblemonrideplus/species_additions/rayquaza.json")
+            + esc("data/cobblemonrideplus/species_additions/greninja.json")
             + '</code></p>' + code(pretty_json(MULTI)) + '<p class="notice">'
             + esc(warning) + '</p><p>' + esc(test) + '</p>' + examples + '</section>')
 

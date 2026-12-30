@@ -44,3 +44,4 @@ article .copy-code{position:absolute;top:8px;right:9px}
 @media(max-width:1020px) and (min-width:901px){.topbar{grid-template-columns:230px minmax(170px,1fr) auto!important;gap:10px}.brand-copy strong{font-size:17px}}
 @media(max-width:900px){.topbar{grid-template-columns:auto minmax(0,1fr) auto!important;gap:9px;padding:0 12px}.header-tools{gap:7px}.header-tools .issues-link{display:none}.layout{display:block}.brand{display:none}body.menu-open .os-overlay{display:block;position:fixed;z-index:35;inset:62px 0 0;background:rgba(0,0,0,.57)}}
 @media(max-width:540px){.header-tools{gap:5px}.header-tools .language{min-width:32px;padding:6px 8px}.header-tools .theme-toggle{width:36px;height:36px}.topbar{gap:5px}.search-wrap input{font-size:12px}}
+@media(min-width:1301px){.layout:has(.page-toc[hidden]){grid-template-columns:320px minmax(0,1fr)}}

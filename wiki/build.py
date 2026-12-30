@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the public Ride+ wiki from bundled riding data only."""
 import html
+import hashlib
 import json
 import posixpath
 import re
@@ -11,6 +12,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data/mounts.json"
 OUT = ROOT / "_site"
 ASSETS = ROOT / "wiki/assets"
+
+def asset_url(path, name):
+    digest = hashlib.sha256((ASSETS / name).read_bytes()).hexdigest()[:12]
+    return f"{link(path, 'assets/' + name)}?v={digest}"
 MODES = ("LAND", "LIQUID", "AIR")
 STATS = ("SPEED", "ACCELERATION", "JUMP", "SKILL", "STAMINA")
 NAMES = {
@@ -122,10 +127,10 @@ def page(path, lang, active, title, body):
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#191919">
 <title>{esc(title)} | Cobblemon Ride+ Wiki</title>
-<link rel="stylesheet" href="{link(path, 'assets/wiki-base.css')}">
-<link rel="stylesheet" href="{link(path, 'assets/wiki-enhancements.css')}">
-<link rel="stylesheet" href="{link(path, 'assets/wiki.css')}">
-<script src="{link(path, 'assets/wiki.js')}"></script></head>
+<link rel="stylesheet" href="{asset_url(path, 'wiki-base.css')}">
+<link rel="stylesheet" href="{asset_url(path, 'wiki-enhancements.css')}">
+<link rel="stylesheet" href="{asset_url(path, 'wiki.css')}">
+<script src="{asset_url(path, 'wiki.js')}"></script></head>
 <body data-root="{root}" data-language="{lang}">
 <div id="reading-progress" class="reading-progress" aria-hidden="true"><span></span></div>
 <header class="topbar">

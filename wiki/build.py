@@ -68,26 +68,88 @@ def mode_icon(mode):
 def badge(mode, t):
     return '<span class="badge ' + mode.lower() + '">' + mode_icon(mode) + esc(t[mode]) + '</span>'
 
+SEARCH_INDEX = []
+
 def page(path, lang, active, title, body):
     t = LABELS[lang]
     prefix = "fr/" if lang == "fr" else ""
     other = "en" if lang == "fr" else "fr"
     alternate = ("fr/" if other == "fr" else "") + path.removeprefix(prefix)
-    nav = []
-    for key, file in (("catalog", "index.html"), ("guide", "guide.html"), ("contribute", "contribute.html")):
-        selected = ' aria-current="page"' if key == active else ""
-        nav.append('<a' + selected + ' href="' + link(path, prefix + file) + '">' + esc(t[key]) + '</a>')
+    root = "../" * path.count("/")
+    search_label = "Rechercher dans le wiki" if lang == "fr" else "Search the wiki"
+    theme_label = "Changer le thème" if lang == "fr" else "Change theme"
+    menu_label = "Ouvrir le menu" if lang == "fr" else "Open menu"
+    toc_label = "Sur cette page" if lang == "fr" else "On this page"
+    community = "Communauté" if lang == "fr" else "Community"
+    docs = "Documentation"
+    support = '<li><a href="' + SUPPORT + '">' + esc(t["support"]) + ' ↗</a></li>'
+    groups = []
+    for group, items in ((docs, (("catalog", "index.html"), ("guide", "guide.html"))),
+                         (community, (("contribute", "contribute.html"),))):
+        links = []
+        for key, file in items:
+            selected = ' class="active" aria-current="page"' if key == active else ""
+            links.append('<li><a' + selected + ' href="' + link(path, prefix + file) + '">' + esc(t[key]) + '</a></li>')
+        if group == community:
+            links.append(support)
+        groups.append('<details class="nav-group" open><summary><span>' + esc(group)
+                      + '</span><span class="nav-chevron" aria-hidden="true"></span></summary><ul>'
+                      + ''.join(links) + '</ul></details>')
+    headings = []
+    used = set()
+    def heading(match):
+        level, contents = match.group(1), match.group(2)
+        label = html.unescape(re.sub(r"<[^>]*>", "", contents)).strip()
+        anchor = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-") or "section"
+        original, n = anchor, 1
+        while anchor in used:
+            n += 1
+            anchor = original + "-" + str(n)
+        used.add(anchor)
+        headings.append((level, label, anchor))
+        return f'<h{level} id="{anchor}">{contents}</h{level}>'
+    body = re.sub(r"<h([23])>(.*?)</h\1>", heading, body, flags=re.S)
+    toc = ''.join('<a class="toc-depth-' + level + '" href="#' + anchor + '">' + esc(label) + '</a>'
+                  for level, label, anchor in headings)
+    toc_hidden = "" if toc else " hidden"
+    search_text = html.unescape(re.sub(r"<[^>]*>", " ", body))
+    SEARCH_INDEX.append({"title": title, "lang": lang, "url": path,
+                         "text": re.sub(r"\s+", " ", search_text).strip()[:6500]})
+    sun = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>'
+    moon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></svg>'
     doc = f'''<!doctype html>
-<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="{lang}" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
-<title>{esc(title)} | Cobblemon Ride+</title>
+<meta name="theme-color" content="#191919">
+<title>{esc(title)} | Cobblemon Ride+ Wiki</title>
+<link rel="stylesheet" href="{link(path, 'assets/wiki-base.css')}">
+<link rel="stylesheet" href="{link(path, 'assets/wiki-enhancements.css')}">
 <link rel="stylesheet" href="{link(path, 'assets/wiki.css')}">
-<script defer src="{link(path, 'assets/wiki.js')}"></script></head>
-<body><header><a class="brand" href="{link(path, prefix + 'index.html')}">{MARK}<span>COBBLEMON <strong>RIDE+</strong><small>Community wiki</small></span></a>
-<a class="language" hreflang="{other}" href="{link(path, alternate)}">{other.upper()}</a></header>
-<div class="layout"><aside><nav aria-label="{esc(t['menu'])}">{''.join(nav)}</nav>
-<div class="side-links"><a href="{PROJECT}">CurseForge</a><a href="{MODRINTH}">Modrinth</a><a href="{SUPPORT}">{esc(t['support'])}</a></div></aside>
-<main>{body}<footer>Cobblemon Ride+ · Minecraft 1.21.1 · Cobblemon 1.8.4</footer></main></div></body></html>'''
+<script src="{link(path, 'assets/wiki.js')}"></script></head>
+<body data-root="{root}" data-language="{lang}">
+<div id="reading-progress" class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="topbar">
+<button id="menu-button" class="menu-button" type="button" aria-label="{esc(menu_label)}" aria-expanded="false">☰</button>
+<a class="brand" href="{link(path, prefix + 'index.html')}" aria-label="Cobblemon Ride+ Wiki">
+<span class="brand-copy"><strong>COBBLEMON RIDE+ <span class="brand-version">Wiki</span></strong></span></a>
+<div class="search-wrap"><span class="search-icon" aria-hidden="true"></span>
+<input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="{esc(search_label)}" aria-label="{esc(search_label)}" aria-controls="search-results" aria-expanded="false">
+<kbd>Ctrl K</kbd><div id="search-results" class="search-results" hidden></div></div>
+<div class="header-tools"><a class="issues-link" href="{SUPPORT}">{esc(t['support'])}</a>
+<a class="language" hreflang="{other}" href="{link(path, alternate)}">{other.upper()}</a>
+<button id="theme-toggle" class="theme-toggle" type="button" aria-label="{esc(theme_label)}" title="{esc(theme_label)}">
+<span class="theme-icon theme-icon-sun" aria-hidden="true">{sun}</span><span class="theme-icon theme-icon-moon" aria-hidden="true">{moon}</span></button></div>
+</header><div id="overlay" class="os-overlay"></div>
+<div class="layout"><nav id="sidebar" class="sidebar" aria-label="{esc(t['menu'])}">
+<div class="sidebar-navigation">{''.join(groups)}</div>
+<div class="sidebar-credits"><div class="sidebar-credits-title"><span class="sidebar-credits-mark">R+</span><span>Cobblemon Ride+ Wiki</span></div>
+<div class="sidebar-credit-person"><strong>LevelsFR</strong><small>Cobblemon Ride+</small></div>
+<div class="sidebar-credit-person"><a href="{PROJECT}">CurseForge</a> · <a href="{MODRINTH}">Modrinth</a></div></div></nav>
+<main><article>{body}<footer class="article-meta">Cobblemon Ride+ · Minecraft 1.21.1 · Cobblemon 1.8.4</footer></article></main>
+<aside id="page-toc" class="page-toc" aria-label="{esc(toc_label)}"{toc_hidden}>
+<strong class="page-toc-title">{esc(toc_label)}</strong><nav>{toc}</nav></aside></div>
+<button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg></button>
+</body></html>'''
     dest = OUT / path
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(doc, encoding="utf-8")
@@ -350,8 +412,10 @@ def main():
     with zipfile.ZipFile(OUT / "rideplus-starter.zip", "w", zipfile.ZIP_DEFLATED) as archive:
         archive.writestr("pack.mcmeta", pretty_json({"pack": {"pack_format": 48, "description": "Ride+ starter"}}))
         archive.writestr("data/cobblemonrideplus/seat_tuning/absol.json", pretty_json(TUNING))
+    (OUT / "search-index.json").write_text(json.dumps(SEARCH_INDEX, ensure_ascii=False), encoding="utf-8")
     print(f"Built {len(rows)} mount entries in {len(LABELS)} languages")
 
 if __name__ == "__main__":
     main()
+
 

@@ -3,6 +3,9 @@
 Public documentation for Cobblemon Ride+. Browse the mount catalogue, riding
 statistics and datapack guides in English or French.
 
+The visual theme follows the [OS Weather Wiki](https://levelsfr.github.io/OSWeather-Wiki/)
+design system, with shared typography, navigation, colors and theme controls.
+
 ## Local build
 
 Python 3.12 is sufficient. From the repository root, run

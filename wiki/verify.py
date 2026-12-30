@@ -20,9 +20,19 @@ def main():
     pages = list(SITE.rglob("*.html"))
     if not pages:
         raise SystemExit("No generated pages")
+    index = json.loads((SITE / "search-index.json").read_text(encoding="utf-8"))
+    if len(index) != len(pages):
+        raise SystemExit("Search index does not match generated pages")
+    for entry in index:
+        if not (SITE / entry["url"]).is_file():
+            raise SystemExit(f"Missing search result: {entry['url']}")
     for page in pages:
         parser = Links()
-        parser.feed(page.read_text(encoding="utf-8"))
+        document = page.read_text(encoding="utf-8")
+        for component in ("topbar", "theme-toggle", "sidebar", "search-results"):
+            if component not in document:
+                raise SystemExit(f"Missing {component} in {page}")
+        parser.feed(document)
         for url in parser.urls:
             parts = urlsplit(url)
             if not parts.scheme and parts.path and not (page.parent / unquote(parts.path)).exists():

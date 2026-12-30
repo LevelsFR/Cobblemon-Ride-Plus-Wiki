@@ -33,7 +33,7 @@ LABELS = {
         "stats": "Configured riding stats", "inherit": "This form patch does not specify movement stats. Existing form data is retained.",
         "note": "Ranges are values in the bundled configuration, not measured in-game speeds. Native or other mod data may take precedence.",
         "form": "Form overlay", "species": "Species definition", "empty": "No matching mounts.",
-        "support": "Project support", "source": "Source project", "menu": "Navigation",
+        "support": "Our Story support", "source": "Source project", "menu": "Navigation",
     },
     "fr": {
         "catalog": "Catalogue des montures", "guide": "Guide datapack", "contribute": "Contribuer",
@@ -54,7 +54,8 @@ ICONS = {
 }
 MARK = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 31l5-12-2-9 8 4 6-7 9 10-7 2-4 12z"/><path d="M18 14l5 4 5-1M15 25l8-5"/></svg>'
 PROJECT = "https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride"
-SUPPORT = "https://discord.com/channels/934267676354834442/1554137721943887882"
+SUPPORT = "https://discord.gg/kb8NSTF45n"
+KOBOLD_SUPPORT = "https://discord.com/channels/934267676354834442/1554137721943887882"
 MODRINTH = "https://modrinth.com/mod/cobblemon-ride"
 
 def esc(value):
@@ -355,17 +356,23 @@ def contribute(lang):
                  "Précisez les versions Minecraft, Cobblemon et Ride+, le loader et les modèles ou addons utilisés.",
                  "Ajoutez des captures ou une vidéo à l’arrêt et en mouvement, les modes testés et les limites connues.",
                  "Indiquez le nom à créditer et si vous autorisez la publication de votre création et de ses instructions sur la page du projet."]
-        action, end = "Ouvrir le support Discord", "Les contributions sont examinées avant une éventuelle publication. Aucun envoi automatique n’est effectué depuis ce wiki."
+        action, end = "Discord Our Story · support plus rapide", "Les contributions sont examinées avant une éventuelle publication. Aucun envoi automatique n’est effectué depuis ce wiki."
     else:
         intro = "Made a mount? Share your datapack with the community."
         items = ["Attach the ZIP or JSON files and name the Pokémon and form.",
                  "Include Minecraft, Cobblemon and Ride+ versions, the loader, and any model packs or addons.",
                  "Add screenshots or video while standing and moving, the modes tested and known limitations.",
                  "Provide your preferred credit and say whether you allow your creation and instructions to be published on the project page."]
-        action, end = "Open Discord support", "Submissions are reviewed before possible publication. This wiki does not send files automatically."
+        action, end = "Our Story Discord · faster support", "Submissions are reviewed before possible publication. This wiki does not send files automatically."
     body = '<div class="eyebrow">COBBLEMON RIDE+ / COMMUNITY</div><h1>' + esc(title) + '</h1>'
     body += '<p class="lead">' + esc(intro) + '</p><ol>' + ''.join('<li>' + esc(x) + '</li>' for x in items) + '</ol>'
-    body += '<p><a class="button" href="' + SUPPORT + '">' + esc(action) + '</a></p><p class="notice">' + esc(end) + '</p>'
+    secondary = "Fil de support sur le Discord KoboldMod" if fr else "Support thread on the KoboldMod Discord"
+    explanation = ("Envoyez votre datapack ou votre monture custom sur Our Story pour un suivi plus rapide. "
+                   "Vous pouvez aussi utiliser le fil KoboldMod, y compris pour proposer une monture absente du mod." if fr else
+                   "Send your datapack or custom mount on Our Story for faster support. "
+                   "You can also use the KoboldMod thread to suggest a mount missing from the mod.")
+    body += '<p>' + esc(explanation) + '</p><p><a class="button" href="' + SUPPORT + '">' + esc(action) + '</a></p>'
+    body += '<p><a href="' + KOBOLD_SUPPORT + '">' + esc(secondary) + ' ↗</a></p><p class="notice">' + esc(end) + '</p>' 
     page(prefix + "contribute.html", lang, "contribute", title, body)
 
 def main():

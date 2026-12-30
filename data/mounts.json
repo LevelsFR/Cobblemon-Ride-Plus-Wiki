@@ -1,0 +1,2759 @@
+[
+  {
+    "slug": "abomasnow",
+    "name": "Abomasnow",
+    "target": "cobblemon:abomasnow",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "25-45",
+          "JUMP": "10-30",
+          "SKILL": "50-75",
+          "STAMINA": "70-95"
+        }
+      }
+    }
+  },
+  {
+    "slug": "absol",
+    "name": "Absol",
+    "target": "cobblemon:absol",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "50-70",
+          "ACCELERATION": "75-85",
+          "JUMP": "20-40",
+          "SKILL": "60-80",
+          "STAMINA": "35-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "aggron",
+    "name": "Aggron",
+    "target": "cobblemon:aggron",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-45",
+          "ACCELERATION": "20-45",
+          "JUMP": "20-40",
+          "SKILL": "35-65",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "ampharos",
+    "name": "Ampharos",
+    "target": "cobblemon:ampharos",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "25-45",
+          "JUMP": "10-25",
+          "SKILL": "35-60",
+          "STAMINA": "30-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "arbok",
+    "name": "Arbok",
+    "target": "cobblemon:arbok",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "65-80",
+          "JUMP": "0-5",
+          "SKILL": "0-30",
+          "STAMINA": "35-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "armaldo",
+    "name": "Armaldo",
+    "target": "cobblemon:armaldo",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "25-45",
+          "JUMP": "15-35",
+          "SKILL": "30-55",
+          "STAMINA": "45-70"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "30-55",
+          "JUMP": "20-40",
+          "SKILL": "35-60",
+          "STAMINA": "45-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "armarouge",
+    "name": "Armarouge",
+    "target": "cobblemon:armarouge",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-55",
+          "ACCELERATION": "40-65",
+          "JUMP": "20-35",
+          "SKILL": "50-80",
+          "STAMINA": "35-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "aurorus",
+    "name": "Aurorus",
+    "target": "cobblemon:aurorus",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "30-55",
+          "JUMP": "15-30",
+          "SKILL": "25-45",
+          "STAMINA": "50-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "avalugg",
+    "name": "Avalugg",
+    "target": "cobblemon:avalugg",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-25",
+          "ACCELERATION": "15-35",
+          "JUMP": "10-20",
+          "SKILL": "30-55",
+          "STAMINA": "40-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "basculegion",
+    "name": "Basculegion",
+    "target": "cobblemon:basculegion",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-75",
+          "ACCELERATION": "40-65",
+          "JUMP": "25-45",
+          "SKILL": "35-60",
+          "STAMINA": "30-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "beartic",
+    "name": "Beartic",
+    "target": "cobblemon:beartic",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-45",
+          "ACCELERATION": "20-45",
+          "JUMP": "20-35",
+          "SKILL": "30-55",
+          "STAMINA": "50-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "bewear",
+    "name": "Bewear",
+    "target": "cobblemon:bewear",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-55",
+          "ACCELERATION": "40-65",
+          "JUMP": "20-30",
+          "SKILL": "25-45",
+          "STAMINA": "55-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "breloom",
+    "name": "Breloom",
+    "target": "cobblemon:breloom",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "butterfree",
+    "name": "Butterfree",
+    "target": "cobblemon:butterfree",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "AIR": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "45-65",
+          "JUMP": "25-40",
+          "SKILL": "60-85",
+          "STAMINA": "40-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "carracosta",
+    "name": "Carracosta",
+    "target": "cobblemon:carracosta",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "15-35",
+          "JUMP": "10-25",
+          "SKILL": "30-55",
+          "STAMINA": "45-80"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "20-40",
+          "JUMP": "20-35",
+          "SKILL": "40-70",
+          "STAMINA": "55-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "celesteela",
+    "name": "Celesteela",
+    "target": "cobblemon:celesteela",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "AIR": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "centiskorch",
+    "name": "Centiskorch",
+    "target": "cobblemon:centiskorch",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-65",
+          "ACCELERATION": "35-60",
+          "JUMP": "20-35",
+          "SKILL": "35-60",
+          "STAMINA": "50-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "ceruledge",
+    "name": "Ceruledge",
+    "target": "cobblemon:ceruledge",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "45-70",
+          "JUMP": "25-40",
+          "SKILL": "60-85",
+          "STAMINA": "30-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "cetitan",
+    "name": "Cetitan",
+    "target": "cobblemon:cetitan",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "20-45",
+          "JUMP": "10-25",
+          "SKILL": "30-55",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "chesnaught",
+    "name": "Chesnaught",
+    "target": "cobblemon:chesnaught",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "30-55",
+          "JUMP": "20-35",
+          "SKILL": "35-60",
+          "STAMINA": "55-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "clodsire",
+    "name": "Clodsire",
+    "target": "cobblemon:clodsire",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "5-20",
+          "ACCELERATION": "10-25",
+          "JUMP": "0-10",
+          "SKILL": "20-40",
+          "STAMINA": "60-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "cloyster",
+    "name": "Cloyster",
+    "target": "cobblemon:cloyster",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-65",
+          "ACCELERATION": "30-50",
+          "JUMP": "15-30",
+          "SKILL": "10-35",
+          "STAMINA": "15-35"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "35-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "30-50",
+          "SKILL": "50-75",
+          "STAMINA": "35-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "coalossal",
+    "name": "Coalossal",
+    "target": "cobblemon:coalossal",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "15-35",
+          "JUMP": "10-25",
+          "SKILL": "25-45",
+          "STAMINA": "65-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "copperajah",
+    "name": "Copperajah",
+    "target": "cobblemon:copperajah",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "20-35",
+          "JUMP": "5-15",
+          "SKILL": "25-45",
+          "STAMINA": "70-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "dialga",
+    "name": "Dialga",
+    "target": "cobblemon:dialga",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-45",
+          "ACCELERATION": "20-45",
+          "JUMP": "20-40",
+          "SKILL": "35-65",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "dodrio",
+    "name": "Dodrio",
+    "target": "cobblemon:dodrio",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-75",
+          "ACCELERATION": "50-70",
+          "JUMP": "45-100",
+          "SKILL": "25-55",
+          "STAMINA": "30-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "dondozo",
+    "name": "Dondozo",
+    "target": "cobblemon:dondozo",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "15-35",
+          "JUMP": "10-25",
+          "SKILL": "25-45",
+          "STAMINA": "75-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "donphan",
+    "name": "Donphan",
+    "target": "cobblemon:donphan",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-50",
+          "ACCELERATION": "30-45",
+          "JUMP": "20-35",
+          "SKILL": "25-40",
+          "STAMINA": "60-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "dracovish",
+    "name": "Dracovish",
+    "target": "cobblemon:dracovish",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "25-45",
+          "JUMP": "10-25",
+          "SKILL": "30-55",
+          "STAMINA": "45-75"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "40-65",
+          "ACCELERATION": "35-60",
+          "JUMP": "30-55",
+          "SKILL": "40-70",
+          "STAMINA": "50-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "dragalge",
+    "name": "Dragalge",
+    "target": "cobblemon:dragalge",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "35-60",
+          "JUMP": "20-40",
+          "SKILL": "40-65",
+          "STAMINA": "45-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "drapion",
+    "name": "Drapion",
+    "target": "cobblemon:drapion",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "20-40",
+          "JUMP": "15-30",
+          "SKILL": "35-60",
+          "STAMINA": "40-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "drednaw",
+    "name": "Drednaw",
+    "target": "cobblemon:drednaw",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-50",
+          "ACCELERATION": "45-65",
+          "JUMP": "20-40",
+          "SKILL": "30-55",
+          "STAMINA": "60-80"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "25-45",
+          "SKILL": "45-70",
+          "STAMINA": "60-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "druddigon",
+    "name": "Druddigon",
+    "target": "cobblemon:druddigon",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-45",
+          "ACCELERATION": "20-45",
+          "JUMP": "20-35",
+          "SKILL": "35-65",
+          "STAMINA": "45-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "eelektross",
+    "name": "Eelektross",
+    "target": "cobblemon:eelektross",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-60",
+          "ACCELERATION": "35-65",
+          "JUMP": "20-40",
+          "SKILL": "45-75",
+          "STAMINA": "45-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "emboar",
+    "name": "Emboar",
+    "target": "cobblemon:emboar",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "25-45",
+          "JUMP": "20-35",
+          "SKILL": "35-60",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "empoleon",
+    "name": "Empoleon",
+    "target": "cobblemon:empoleon",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "15-35",
+          "JUMP": "15-30",
+          "SKILL": "30-55",
+          "STAMINA": "30-60"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-60",
+          "ACCELERATION": "30-60",
+          "JUMP": "25-45",
+          "SKILL": "45-75",
+          "STAMINA": "40-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "enamorus",
+    "name": "Enamorus",
+    "target": "cobblemon:enamorus",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "21-40",
+          "JUMP": "41-60",
+          "SKILL": "21-40",
+          "STAMINA": "41-60"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "41-60",
+          "JUMP": "41-60",
+          "SKILL": "41-60",
+          "STAMINA": "41-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "exeggutor",
+    "name": "Exeggutor",
+    "target": "cobblemon:exeggutor",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "exploud",
+    "name": "Exploud",
+    "target": "cobblemon:exploud",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "20-40",
+          "JUMP": "15-30",
+          "SKILL": "25-45",
+          "STAMINA": "30-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "feraligatr",
+    "name": "Feraligatr",
+    "target": "cobblemon:feraligatr",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-50",
+          "ACCELERATION": "30-55",
+          "JUMP": "25-40",
+          "SKILL": "25-45",
+          "STAMINA": "45-70"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "40-65",
+          "JUMP": "30-55",
+          "SKILL": "40-70",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "flamigo",
+    "name": "Flamigo",
+    "target": "cobblemon:flamigo",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-40",
+          "ACCELERATION": "10-40",
+          "JUMP": "10-40",
+          "SKILL": "80-100",
+          "STAMINA": "10-40"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "floatzel",
+    "name": "Floatzel",
+    "target": "cobblemon:floatzel",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "35-65",
+          "ACCELERATION": "40-70",
+          "JUMP": "25-45",
+          "SKILL": "45-75",
+          "STAMINA": "35-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "galvantula",
+    "name": "Galvantula",
+    "target": "cobblemon:galvantula",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-65",
+          "ACCELERATION": "45-70",
+          "JUMP": "25-45",
+          "SKILL": "50-75",
+          "STAMINA": "35-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "garganacl",
+    "name": "Garganacl",
+    "target": "cobblemon:garganacl",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-30",
+          "ACCELERATION": "10-25",
+          "JUMP": "10-20",
+          "SKILL": "30-55",
+          "STAMINA": "55-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "gengar",
+    "name": "Gengar",
+    "target": "cobblemon:gengar",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-40",
+          "ACCELERATION": "35-55",
+          "JUMP": "20-35",
+          "SKILL": "45-65",
+          "STAMINA": "30-55"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "20-35",
+          "ACCELERATION": "25-45",
+          "JUMP": "25-45",
+          "SKILL": "55-80",
+          "STAMINA": "30-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "mega_gengar",
+    "name": "Gengar (Mega)",
+    "target": "cobblemon:gengar",
+    "form": "Mega",
+    "aspects": [
+      "mega"
+    ],
+    "behaviours": {}
+  },
+  {
+    "slug": "gliscor",
+    "name": "Gliscor",
+    "target": "cobblemon:gliscor",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-40",
+          "ACCELERATION": "55-65",
+          "JUMP": "15-25",
+          "SKILL": "10-25",
+          "STAMINA": "20-30"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "30-65",
+          "ACCELERATION": "45-75",
+          "JUMP": "30-65",
+          "SKILL": "55-85",
+          "STAMINA": "30-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "golduck",
+    "name": "Golduck",
+    "target": "cobblemon:golduck",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-60",
+          "ACCELERATION": "45-65",
+          "JUMP": "35-55",
+          "SKILL": "40-65",
+          "STAMINA": "40-65"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "55-75",
+          "ACCELERATION": "60-80",
+          "JUMP": "40-60",
+          "SKILL": "50-70",
+          "STAMINA": "50-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "golisopod",
+    "name": "Golisopod",
+    "target": "cobblemon:golisopod",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "25-45",
+          "JUMP": "15-30",
+          "SKILL": "35-60",
+          "STAMINA": "45-70"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-70",
+          "ACCELERATION": "45-70",
+          "JUMP": "20-40",
+          "SKILL": "40-65",
+          "STAMINA": "45-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "gorebyss",
+    "name": "Gorebyss",
+    "target": "cobblemon:gorebyss",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-40",
+          "ACCELERATION": "10-40",
+          "JUMP": "10-40",
+          "SKILL": "80-100",
+          "STAMINA": "10-40"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "gougingfire",
+    "name": "Gouging Fire",
+    "target": "cobblemon:gougingfire",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-45",
+          "ACCELERATION": "20-45",
+          "JUMP": "20-40",
+          "SKILL": "35-65",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "greninja",
+    "name": "Greninja",
+    "target": "cobblemon:greninja",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-70",
+          "ACCELERATION": "40-70",
+          "JUMP": "35-60",
+          "SKILL": "45-75",
+          "STAMINA": "30-55"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "40-65",
+          "JUMP": "30-55",
+          "SKILL": "40-70",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "hariyama",
+    "name": "Hariyama",
+    "target": "cobblemon:hariyama",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "15-35",
+          "JUMP": "10-25",
+          "SKILL": "30-55",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "haxorus",
+    "name": "Haxorus",
+    "target": "cobblemon:haxorus",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "30-55",
+          "JUMP": "25-45",
+          "SKILL": "35-65",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "hippowdon",
+    "name": "Hippowdon",
+    "target": "cobblemon:hippowdon",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "15-35",
+          "JUMP": "15-30",
+          "SKILL": "25-45",
+          "STAMINA": "60-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "houndoom",
+    "name": "Houndoom",
+    "target": "cobblemon:houndoom",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-65",
+          "ACCELERATION": "55-80",
+          "JUMP": "25-45",
+          "SKILL": "30-60",
+          "STAMINA": "25-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "huntail",
+    "name": "Huntail",
+    "target": "cobblemon:huntail",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-40",
+          "ACCELERATION": "10-40",
+          "JUMP": "10-40",
+          "SKILL": "80-100",
+          "STAMINA": "10-40"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "hydrapple",
+    "name": "Hydrapple",
+    "target": "cobblemon:hydrapple",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "25-45",
+          "JUMP": "20-35",
+          "SKILL": "35-60",
+          "STAMINA": "50-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "ironleaves",
+    "name": "Iron Leaves",
+    "target": "cobblemon:ironleaves",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "55-85",
+          "ACCELERATION": "55-80",
+          "JUMP": "25-45",
+          "SKILL": "45-70",
+          "STAMINA": "35-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "ironvaliant",
+    "name": "Iron Valiant",
+    "target": "cobblemon:ironvaliant",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-60",
+          "ACCELERATION": "50-70",
+          "JUMP": "20-35",
+          "SKILL": "55-75",
+          "STAMINA": "35-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "jellicent",
+    "name": "Jellicent",
+    "target": "cobblemon:jellicent",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "25-50",
+          "JUMP": "20-35",
+          "SKILL": "35-65",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "kingdra",
+    "name": "Kingdra",
+    "target": "cobblemon:kingdra",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "40-70",
+          "ACCELERATION": "45-70",
+          "JUMP": "20-40",
+          "SKILL": "45-75",
+          "STAMINA": "35-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "kingler",
+    "name": "Kingler",
+    "target": "cobblemon:kingler",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "25-50",
+          "JUMP": "10-25",
+          "SKILL": "20-40",
+          "STAMINA": "30-55"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "35-60",
+          "JUMP": "15-35",
+          "SKILL": "45-70",
+          "STAMINA": "40-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "klawf",
+    "name": "Klawf",
+    "target": "cobblemon:klawf",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "20-35",
+          "JUMP": "10-25",
+          "SKILL": "35-55",
+          "STAMINA": "45-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "kommoo",
+    "name": "Kommoo",
+    "target": "cobblemon:kommoo",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-55",
+          "ACCELERATION": "40-60",
+          "JUMP": "20-35",
+          "SKILL": "45-70",
+          "STAMINA": "50-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "krookodile",
+    "name": "Krookodile",
+    "target": "cobblemon:krookodile",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "25-50",
+          "JUMP": "20-40",
+          "SKILL": "40-70",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "kyurem",
+    "name": "Kyurem",
+    "target": "cobblemon:kyurem",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "30-60",
+          "JUMP": "30-65",
+          "SKILL": "20-50",
+          "STAMINA": "30-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "landorus",
+    "name": "Landorus",
+    "target": "cobblemon:landorus",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "21-40",
+          "JUMP": "41-60",
+          "SKILL": "21-40",
+          "STAMINA": "41-60"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "41-60",
+          "JUMP": "41-60",
+          "SKILL": "41-60",
+          "STAMINA": "41-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "lanturn",
+    "name": "Lanturn",
+    "target": "cobblemon:lanturn",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "35-60",
+          "JUMP": "25-45",
+          "SKILL": "45-75",
+          "STAMINA": "40-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "ludicolo",
+    "name": "Ludicolo",
+    "target": "cobblemon:ludicolo",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "20-40",
+          "JUMP": "15-30",
+          "SKILL": "25-45",
+          "STAMINA": "30-55"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "30-55",
+          "JUMP": "20-35",
+          "SKILL": "40-70",
+          "STAMINA": "35-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "lunala",
+    "name": "Lunala",
+    "target": "cobblemon:lunala",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "AIR": {
+        "stats": {
+          "SPEED": "30-80",
+          "ACCELERATION": "45-75",
+          "JUMP": "30-65",
+          "SKILL": "55-85",
+          "STAMINA": "70-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "luxray",
+    "name": "Luxray",
+    "target": "cobblemon:luxray",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "25-50",
+          "JUMP": "20-40",
+          "SKILL": "40-70",
+          "STAMINA": "35-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "lycanroc",
+    "name": "Lycanroc",
+    "target": "cobblemon:lycanroc",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-70",
+          "ACCELERATION": "50-75",
+          "JUMP": "25-50",
+          "SKILL": "45-70",
+          "STAMINA": "35-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "mabosstiff",
+    "name": "Mabosstiff",
+    "target": "cobblemon:mabosstiff",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "35-55",
+          "JUMP": "20-35",
+          "SKILL": "30-50",
+          "STAMINA": "40-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "manectric",
+    "name": "Manectric",
+    "target": "cobblemon:manectric",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-65",
+          "ACCELERATION": "35-65",
+          "JUMP": "20-40",
+          "SKILL": "30-55",
+          "STAMINA": "25-45"
+        }
+      }
+    }
+  },
+  {
+    "slug": "meganium",
+    "name": "Meganium",
+    "target": "cobblemon:meganium",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "35-60",
+          "JUMP": "30-55",
+          "SKILL": "20-45",
+          "STAMINA": "50-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "mightyena",
+    "name": "Mightyena",
+    "target": "cobblemon:mightyena",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "25-50",
+          "JUMP": "20-40",
+          "SKILL": "30-55",
+          "STAMINA": "25-45"
+        }
+      }
+    }
+  },
+  {
+    "slug": "miltank",
+    "name": "Miltank",
+    "target": "cobblemon:miltank",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "30-55",
+          "JUMP": "20-35",
+          "SKILL": "25-45",
+          "STAMINA": "50-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "moltres_galar",
+    "name": "Moltres (Galar)",
+    "target": "cobblemon:moltres",
+    "form": "Galar",
+    "aspects": [
+      "galarian"
+    ],
+    "behaviours": {}
+  },
+  {
+    "slug": "nidoking",
+    "name": "Nidoking",
+    "target": "cobblemon:nidoking",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-55",
+          "ACCELERATION": "65-75",
+          "JUMP": "30-50",
+          "SKILL": "40-70",
+          "STAMINA": "30-45"
+        }
+      }
+    }
+  },
+  {
+    "slug": "nidoqueen",
+    "name": "Nidoqueen",
+    "target": "cobblemon:nidoqueen",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "20-70",
+          "JUMP": "5-10",
+          "SKILL": "15-30",
+          "STAMINA": "30-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "nihilego",
+    "name": "Nihilego",
+    "target": "cobblemon:nihilego",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "AIR": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "30-55",
+          "JUMP": "20-45",
+          "SKILL": "50-75",
+          "STAMINA": "55-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "ninetales",
+    "name": "Ninetales",
+    "target": "cobblemon:ninetales",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-70",
+          "ACCELERATION": "65-85",
+          "JUMP": "40-60",
+          "SKILL": "40-75",
+          "STAMINA": "30-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "noctowl",
+    "name": "Noctowl",
+    "target": "cobblemon:noctowl",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-35",
+          "ACCELERATION": "35-55",
+          "JUMP": "10-25",
+          "SKILL": "15-30",
+          "STAMINA": "20-35"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "25-55",
+          "ACCELERATION": "30-55",
+          "JUMP": "30-55",
+          "SKILL": "45-75",
+          "STAMINA": "30-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "oinkologne",
+    "name": "Oinkologne",
+    "target": "cobblemon:oinkologne",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "20-40",
+          "JUMP": "15-30",
+          "SKILL": "20-40",
+          "STAMINA": "40-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "overqwil",
+    "name": "Overqwil",
+    "target": "cobblemon:overqwil",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "30-50",
+          "JUMP": "15-35",
+          "SKILL": "40-70",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "palafin",
+    "name": "Palafin",
+    "target": "cobblemon:palafin",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-75",
+          "ACCELERATION": "45-70",
+          "JUMP": "35-60",
+          "SKILL": "50-80",
+          "STAMINA": "40-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "pangoro",
+    "name": "Pangoro",
+    "target": "cobblemon:pangoro",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "pelipper",
+    "name": "Pelipper",
+    "target": "cobblemon:pelipper",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "15-35",
+          "JUMP": "15-30",
+          "SKILL": "25-40",
+          "STAMINA": "20-40"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "35-65",
+          "ACCELERATION": "40-70",
+          "JUMP": "30-55",
+          "SKILL": "45-75",
+          "STAMINA": "25-50"
+        }
+      }
+    }
+  },
+  {
+    "slug": "pyroar",
+    "name": "Pyroar",
+    "target": "cobblemon:pyroar",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "ragingbolt",
+    "name": "Raging Bolt",
+    "target": "cobblemon:ragingbolt",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-55",
+          "ACCELERATION": "40-60",
+          "JUMP": "15-35",
+          "SKILL": "35-55",
+          "STAMINA": "90-110"
+        }
+      }
+    }
+  },
+  {
+    "slug": "raichu",
+    "name": "Raichu",
+    "target": "cobblemon:raichu",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "rampardos",
+    "name": "Rampardos",
+    "target": "cobblemon:rampardos",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "20-45",
+          "JUMP": "20-35",
+          "SKILL": "35-60",
+          "STAMINA": "40-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "rapidash",
+    "name": "Rapidash",
+    "target": "cobblemon:rapidash",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "60-85",
+          "ACCELERATION": "55-80",
+          "JUMP": "30-50",
+          "SKILL": "35-55",
+          "STAMINA": "35-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "raticate",
+    "name": "Raticate",
+    "target": "cobblemon:raticate",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "rayquaza",
+    "name": "Rayquaza",
+    "target": "cobblemon:rayquaza",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "41-60",
+          "JUMP": "41-60",
+          "SKILL": "21-40",
+          "STAMINA": "61-80"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "41-60",
+          "ACCELERATION": "0-20",
+          "JUMP": "41-60",
+          "SKILL": "21-40",
+          "STAMINA": "0-20"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "41-75",
+          "ACCELERATION": "61-68",
+          "JUMP": "41-60",
+          "SKILL": "150-180",
+          "STAMINA": "162-220"
+        }
+      }
+    }
+  },
+  {
+    "slug": "mega_rayquaza",
+    "name": "Rayquaza (Mega)",
+    "target": "cobblemon:rayquaza",
+    "form": "Mega",
+    "aspects": [
+      "mega"
+    ],
+    "behaviours": {}
+  },
+  {
+    "slug": "regice",
+    "name": "Regice",
+    "target": "cobblemon:regice",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "10-30",
+          "JUMP": "10-25",
+          "SKILL": "35-60",
+          "STAMINA": "40-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "regidrago",
+    "name": "Regidrago",
+    "target": "cobblemon:regidrago",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-55",
+          "ACCELERATION": "25-45",
+          "JUMP": "25-45",
+          "SKILL": "35-60",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "regieleki",
+    "name": "Regieleki",
+    "target": "cobblemon:regieleki",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-55",
+          "ACCELERATION": "65-75",
+          "JUMP": "30-50",
+          "SKILL": "40-70",
+          "STAMINA": "30-45"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "75-85",
+          "JUMP": "40-80",
+          "SKILL": "10-25",
+          "STAMINA": "5-10"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "70-80",
+          "ACCELERATION": "50-70",
+          "JUMP": "20-70",
+          "SKILL": "50-60",
+          "STAMINA": "30-50"
+        }
+      }
+    }
+  },
+  {
+    "slug": "regigigas",
+    "name": "Regigigas",
+    "target": "cobblemon:regigigas",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "18-32",
+          "ACCELERATION": "10-25",
+          "JUMP": "10-22",
+          "SKILL": "60-85",
+          "STAMINA": "70-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "regirock",
+    "name": "Regirock",
+    "target": "cobblemon:regirock",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "10-30",
+          "JUMP": "10-25",
+          "SKILL": "35-60",
+          "STAMINA": "40-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "registeel",
+    "name": "Registeel",
+    "target": "cobblemon:registeel",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "10-30",
+          "JUMP": "10-25",
+          "SKILL": "35-60",
+          "STAMINA": "40-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "revavroom",
+    "name": "Revavroom",
+    "target": "cobblemon:revavroom",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "55-90",
+          "ACCELERATION": "60-95",
+          "JUMP": "5-20",
+          "SKILL": "40-65",
+          "STAMINA": "45-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "rillaboom",
+    "name": "Rillaboom",
+    "target": "cobblemon:rillaboom",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "30-50",
+          "ACCELERATION": "30-55",
+          "JUMP": "20-35",
+          "SKILL": "40-65",
+          "STAMINA": "55-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "samurott",
+    "name": "Samurott",
+    "target": "cobblemon:samurott",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "20-40",
+          "JUMP": "15-30",
+          "SKILL": "30-55",
+          "STAMINA": "40-70"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-55",
+          "ACCELERATION": "30-55",
+          "JUMP": "25-45",
+          "SKILL": "45-75",
+          "STAMINA": "50-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "sandslash",
+    "name": "Sandslash",
+    "target": "cobblemon:sandslash",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "45-65",
+          "ACCELERATION": "45-65",
+          "JUMP": "45-65",
+          "SKILL": "45-65",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "sawsbuck",
+    "name": "Sawsbuck",
+    "target": "cobblemon:sawsbuck",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "25-50",
+          "JUMP": "25-45",
+          "SKILL": "35-60",
+          "STAMINA": "35-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "sceptile",
+    "name": "Sceptile",
+    "target": "cobblemon:sceptile",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-70",
+          "ACCELERATION": "40-70",
+          "JUMP": "35-60",
+          "SKILL": "45-75",
+          "STAMINA": "30-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "shiftry",
+    "name": "Shiftry",
+    "target": "cobblemon:shiftry",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "25-45",
+          "JUMP": "20-40",
+          "SKILL": "40-70",
+          "STAMINA": "30-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "silvally",
+    "name": "Silvally",
+    "target": "cobblemon:silvally",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-40",
+          "ACCELERATION": "30-60",
+          "JUMP": "30-65",
+          "SKILL": "20-50",
+          "STAMINA": "30-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "skeledirge",
+    "name": "Skeledirge",
+    "target": "cobblemon:skeledirge",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "20-40",
+          "JUMP": "20-35",
+          "SKILL": "45-75",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "slowbro",
+    "name": "Slowbro",
+    "target": "cobblemon:slowbro",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "18-30",
+          "ACCELERATION": "20-35",
+          "JUMP": "10-20",
+          "SKILL": "20-35",
+          "STAMINA": "65-95"
+        }
+      }
+    }
+  },
+  {
+    "slug": "snorlax",
+    "name": "Snorlax",
+    "target": "cobblemon:snorlax",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "0-20",
+          "JUMP": "10-25",
+          "SKILL": "0-25",
+          "STAMINA": "70-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "solgaleo",
+    "name": "Solgaleo",
+    "target": "cobblemon:solgaleo",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "60-85",
+          "ACCELERATION": "55-80",
+          "JUMP": "30-50",
+          "SKILL": "35-55",
+          "STAMINA": "35-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "steelix",
+    "name": "Steelix",
+    "target": "cobblemon:steelix",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-30",
+          "ACCELERATION": "15-35",
+          "JUMP": "0-10",
+          "SKILL": "35-60",
+          "STAMINA": "60-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "stonjourner",
+    "name": "Stonjourner",
+    "target": "cobblemon:stonjourner",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "20-35",
+          "JUMP": "5-15",
+          "SKILL": "20-40",
+          "STAMINA": "60-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "stoutland",
+    "name": "Stoutland",
+    "target": "cobblemon:stoutland",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-50",
+          "ACCELERATION": "25-45",
+          "JUMP": "20-35",
+          "SKILL": "35-60",
+          "STAMINA": "50-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "swampert",
+    "name": "Swampert",
+    "target": "cobblemon:swampert",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-35",
+          "ACCELERATION": "80-85",
+          "JUMP": "40-60",
+          "SKILL": "35-70",
+          "STAMINA": "45-65"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-50",
+          "ACCELERATION": "75-85",
+          "JUMP": "40-60",
+          "SKILL": "60-80",
+          "STAMINA": "45-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "swellow",
+    "name": "Swellow",
+    "target": "cobblemon:swellow",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "15-35",
+          "JUMP": "15-30",
+          "SKILL": "25-40",
+          "STAMINA": "20-40"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "35-65",
+          "ACCELERATION": "40-70",
+          "JUMP": "30-55",
+          "SKILL": "45-75",
+          "STAMINA": "25-50"
+        }
+      }
+    }
+  },
+  {
+    "slug": "talonflame",
+    "name": "Talonflame",
+    "target": "cobblemon:talonflame",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "25-45",
+          "ACCELERATION": "35-55",
+          "JUMP": "15-30",
+          "SKILL": "20-40",
+          "STAMINA": "20-35"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "45-85",
+          "ACCELERATION": "50-80",
+          "JUMP": "35-65",
+          "SKILL": "55-85",
+          "STAMINA": "35-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "tangrowth",
+    "name": "Tangrowth",
+    "target": "cobblemon:tangrowth",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "15-30",
+          "JUMP": "10-25",
+          "SKILL": "35-60",
+          "STAMINA": "45-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "tentacruel",
+    "name": "Tentacruel",
+    "target": "cobblemon:tentacruel",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "5-20",
+          "ACCELERATION": "5-20",
+          "JUMP": "0-5",
+          "SKILL": "20-40",
+          "STAMINA": "30-60"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-60",
+          "ACCELERATION": "40-65",
+          "JUMP": "25-55",
+          "SKILL": "45-75",
+          "STAMINA": "40-80"
+        }
+      }
+    }
+  },
+  {
+    "slug": "thundurus",
+    "name": "Thundurus",
+    "target": "cobblemon:thundurus",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "21-40",
+          "JUMP": "41-60",
+          "SKILL": "21-40",
+          "STAMINA": "41-60"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "41-60",
+          "JUMP": "41-60",
+          "SKILL": "41-60",
+          "STAMINA": "41-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "torkoal",
+    "name": "Torkoal",
+    "target": "cobblemon:torkoal",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-25",
+          "ACCELERATION": "10-25",
+          "JUMP": "10-20",
+          "SKILL": "30-55",
+          "STAMINA": "50-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "tornadus",
+    "name": "Tornadus",
+    "target": "cobblemon:tornadus",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "21-40",
+          "JUMP": "41-60",
+          "SKILL": "21-40",
+          "STAMINA": "41-60"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "21-40",
+          "ACCELERATION": "41-60",
+          "JUMP": "41-60",
+          "SKILL": "41-60",
+          "STAMINA": "41-60"
+        }
+      }
+    }
+  },
+  {
+    "slug": "torterra",
+    "name": "Torterra",
+    "target": "cobblemon:torterra",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-35",
+          "ACCELERATION": "15-35",
+          "JUMP": "15-30",
+          "SKILL": "35-60",
+          "STAMINA": "55-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "toucannon",
+    "name": "Toucannon",
+    "target": "cobblemon:toucannon",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "20-40",
+          "JUMP": "15-30",
+          "SKILL": "30-50",
+          "STAMINA": "25-45"
+        }
+      },
+      "AIR": {
+        "stats": {
+          "SPEED": "35-70",
+          "ACCELERATION": "40-70",
+          "JUMP": "25-60",
+          "SKILL": "55-85",
+          "STAMINA": "35-65"
+        }
+      }
+    }
+  },
+  {
+    "slug": "toxicroak",
+    "name": "Toxicroak",
+    "target": "cobblemon:toxicroak",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "40-65",
+          "ACCELERATION": "40-65",
+          "JUMP": "25-45",
+          "SKILL": "35-60",
+          "STAMINA": "30-55"
+        }
+      }
+    }
+  },
+  {
+    "slug": "turtonator",
+    "name": "Turtonator",
+    "target": "cobblemon:turtonator",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "15-30",
+          "ACCELERATION": "20-40",
+          "JUMP": "5-15",
+          "SKILL": "25-45",
+          "STAMINA": "55-85"
+        }
+      }
+    }
+  },
+  {
+    "slug": "tyranitar",
+    "name": "Tyranitar",
+    "target": "cobblemon:tyranitar",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-35",
+          "ACCELERATION": "30-55",
+          "JUMP": "15-30",
+          "SKILL": "40-60",
+          "STAMINA": "70-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "tyrantrum",
+    "name": "Tyrantrum",
+    "target": "cobblemon:tyrantrum",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "20-30",
+          "ACCELERATION": "50-70",
+          "JUMP": "40-55",
+          "SKILL": "40-60",
+          "STAMINA": "70-100"
+        }
+      }
+    }
+  },
+  {
+    "slug": "veluza",
+    "name": "Veluza",
+    "target": "cobblemon:veluza",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-75",
+          "ACCELERATION": "50-80",
+          "JUMP": "20-40",
+          "SKILL": "40-70",
+          "STAMINA": "35-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "walkingwake",
+    "name": "Walking Wake",
+    "target": "cobblemon:walkingwake",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "35-60",
+          "ACCELERATION": "35-60",
+          "JUMP": "25-45",
+          "SKILL": "25-45",
+          "STAMINA": "40-70"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "45-75",
+          "ACCELERATION": "40-70",
+          "JUMP": "30-55",
+          "SKILL": "35-60",
+          "STAMINA": "45-75"
+        }
+      }
+    }
+  },
+  {
+    "slug": "walrein",
+    "name": "Walrein",
+    "target": "cobblemon:walrein",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "10-25",
+          "ACCELERATION": "15-35",
+          "JUMP": "10-20",
+          "SKILL": "30-55",
+          "STAMINA": "40-80"
+        }
+      },
+      "LIQUID": {
+        "stats": {
+          "SPEED": "30-60",
+          "ACCELERATION": "30-55",
+          "JUMP": "25-40",
+          "SKILL": "45-75",
+          "STAMINA": "50-90"
+        }
+      }
+    }
+  },
+  {
+    "slug": "yanmega",
+    "name": "Yanmega",
+    "target": "cobblemon:yanmega",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "AIR": {
+        "stats": {
+          "SPEED": "60-80",
+          "ACCELERATION": "65-85",
+          "JUMP": "30-55",
+          "SKILL": "45-70",
+          "STAMINA": "45-70"
+        }
+      }
+    }
+  },
+  {
+    "slug": "zarude",
+    "name": "Zarude",
+    "target": "cobblemon:zarude",
+    "form": null,
+    "aspects": [],
+    "behaviours": {
+      "LAND": {
+        "stats": {
+          "SPEED": "60-85",
+          "ACCELERATION": "55-80",
+          "JUMP": "30-50",
+          "SKILL": "45-65",
+          "STAMINA": "40-65"
+        }
+      }
+    }
+  }
+]

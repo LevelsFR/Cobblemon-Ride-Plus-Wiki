@@ -1,0 +1,107 @@
+{
+  "target": "cobblemon:greninja",
+  "riding": {
+    "behaviours": {
+      "LAND": {
+        "key": "cobblemon:land/horse",
+        "rideSounds": [],
+        "stats": {
+          "ACCELERATION": "40-70",
+          "JUMP": "35-60",
+          "SKILL": "45-75",
+          "SPEED": "40-70",
+          "STAMINA": "30-55"
+        }
+      },
+      "LIQUID": {
+        "key": "cobblemon:liquid/dolphin",
+        "rideSounds": [
+          {
+            "muffleEnabled": true,
+            "pitchExpr": "math.max(1.0 ,0.2 + math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2))",
+            "playForNonPassengers": true,
+            "soundLocation": "cobblemon:ride.loop.water_surface",
+            "volumeExpr": "math.pow(math.min(q.ride_velocity() / 1.5, 1.0),2)"
+          }
+        ],
+        "stats": {
+          "ACCELERATION": "40-65",
+          "JUMP": "30-55",
+          "SKILL": "40-70",
+          "SPEED": "35-60",
+          "STAMINA": "45-80"
+        }
+      }
+    },
+    "seats": [
+      {
+        "locator": "middle",
+        "ridePlusBone": "torso",
+        "ridePlusOffset": {
+          "x": 0,
+          "y": 0.45,
+          "z": 0.15
+        },
+        "ridePlusRotation": {
+          "x": 8,
+          "y": 0,
+          "z": 0
+        },
+        "ridePlusPoseOverrides": {
+          "STAND": {
+            "offset": {
+              "x": 0.08,
+              "y": 0.57,
+              "z": 0.7
+            },
+            "rotation": {
+              "x": -5,
+              "y": 4,
+              "z": -5
+            }
+          },
+          "WALK": {
+            "offset": {
+              "x": 0.08,
+              "y": 0.25,
+              "z": 0.35
+            },
+            "rotation": {
+              "x": 25,
+              "y": 4,
+              "z": -5
+            },
+            "smoothing": 0.65
+          },
+          "FLOAT": {
+            "offset": {
+              "x": 0,
+              "y": 0.4,
+              "z": 0.7
+            },
+            "rotation": {
+              "x": 15,
+              "y": 0,
+              "z": 0
+            },
+            "smoothing": 0.2
+          },
+          "SWIM": {
+            "offset": {
+              "x": 0,
+              "y": -0.4,
+              "z": 0.3
+            },
+            "rotation": {
+              "x": 55,
+              "y": 0,
+              "z": 0
+            },
+            "smoothing": 0.3
+          }
+        },
+        "ridePlusUseSeats": true
+      }
+    ]
+  }
+}

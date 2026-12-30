@@ -55,7 +55,7 @@ ICONS = {
 MARK = '<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 31l5-12-2-9 8 4 6-7 9 10-7 2-4 12z"/><path d="M18 14l5 4 5-1M15 25l8-5"/></svg>'
 PROJECT = "https://www.curseforge.com/minecraft/mc-mods/cobblemon-ride"
 SUPPORT = "https://discord.gg/kb8NSTF45n"
-KOBOLD_SUPPORT = "https://discord.com/channels/934267676354834442/1554137721943887882"
+COBBLEMON_SUPPORT = "https://discord.com/channels/934267676354834442/1554137721943887882"
 MODRINTH = "https://modrinth.com/mod/cobblemon-ride"
 
 def esc(value):
@@ -366,13 +366,13 @@ def contribute(lang):
         action, end = "Our Story Discord · faster support", "Submissions are reviewed before possible publication. This wiki does not send files automatically."
     body = '<div class="eyebrow">COBBLEMON RIDE+ / COMMUNITY</div><h1>' + esc(title) + '</h1>'
     body += '<p class="lead">' + esc(intro) + '</p><ol>' + ''.join('<li>' + esc(x) + '</li>' for x in items) + '</ol>'
-    secondary = "Fil de support sur le Discord KoboldMod" if fr else "Support thread on the KoboldMod Discord"
+    secondary = "Fil de support sur le Discord Cobblemon" if fr else "Support thread on the Cobblemon Discord"
     explanation = ("Envoyez votre datapack ou votre monture custom sur Our Story pour un suivi plus rapide. "
-                   "Vous pouvez aussi utiliser le fil KoboldMod, y compris pour proposer une monture absente du mod." if fr else
+                   "Vous pouvez aussi utiliser le fil Cobblemon, y compris pour proposer une monture absente du mod." if fr else
                    "Send your datapack or custom mount on Our Story for faster support. "
-                   "You can also use the KoboldMod thread to suggest a mount missing from the mod.")
+                   "You can also use the Cobblemon thread to suggest a mount missing from the mod.")
     body += '<p>' + esc(explanation) + '</p><p><a class="button" href="' + SUPPORT + '">' + esc(action) + '</a></p>'
-    body += '<p><a href="' + KOBOLD_SUPPORT + '">' + esc(secondary) + ' ↗</a></p><p class="notice">' + esc(end) + '</p>' 
+    body += '<p><a href="' + COBBLEMON_SUPPORT + '">' + esc(secondary) + ' ↗</a></p><p class="notice">' + esc(end) + '</p>' 
     page(prefix + "contribute.html", lang, "contribute", title, body)
 
 def main():
